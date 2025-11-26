@@ -1,0 +1,20 @@
+.btn-primary-filled-sm {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  font-family: var(--font-family-main);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+  display: inline-block;
+}
+.btn-primary-filled-sm:hover {
+  background-color: var(--btn-primary-hover);
+}
+.btn-primary-filled-sm:active {
+  background-color: var(--btn-primary-active);
+  transform: scale(0.97);
+}
